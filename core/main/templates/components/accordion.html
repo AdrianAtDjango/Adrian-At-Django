@@ -1,0 +1,50 @@
+{% load static %}
+<div class="images">
+    <img id="main-image" src="{% static 'assets/accordion-pic-1.jpg' %}" alt="">
+</div>
+<div class="container">
+    <div class="accordion" data-image="{% static 'assets/accordion-pic-1.jpg' %}">
+        <button class="accordion-header">
+            <span>
+                Competições Senac 2025
+            </span>
+        </button>
+
+        <div class="accordion-body">
+            <p>
+                Participei de uma competição nacional representando o Senac, enfrentando desafios complexos em programação e desenvolvimento de sistemas. A experiência me permitiu mostrar minhas habilidades em <b>Python e Django</b>, aprender com os melhores e fortalecer minha capacidade de resolver problemas sob pressão.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion" data-image="{% static 'assets/accordion-pic-2.jpg' %}">
+        <button class="accordion-header">
+            <span>
+                Treinamento Intensivo
+            </span>
+        </button>
+
+        <div class="none">
+            <p>
+                Passei por um <b>treinamento intensivo em Python e Django,</b> me aprofundando no desenvolvimento backend e em boas práticas de software, e desenvolvi minha capacidade de pensar e projetar produtos digitais, transformando ideias em soluções práticas e experiências intuitivas para os usuários.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion" data-image="{% static 'assets/accordion-pic-3.jpg' %}">
+        <button class="accordion-header">
+            <span>
+                Minhas Qualificações
+            </span>
+        </button>
+
+        <div class="none">
+            <p>
+                Atuo como desenvolvedor fullstack, explorando tanto o frontend quanto o backend para construir sistemas robustos e eficientes. Meu foco está em pensar e projetar produtos digitais, transformando ideias em soluções práticas e experiências intuitivas para os usuários, pensando desde a <b>Prototipação à Lógica de Negócios.</b> 
+            </p>
+        </div>
+    </div>
+</div>
+
+<script src="{% static 'js/accordion.js' %}">
+</script>

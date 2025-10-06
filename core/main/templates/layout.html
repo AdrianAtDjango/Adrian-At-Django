@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrian's Odyssey</title>
+    <link rel="icon" href="{% static 'assets/adrianatdjango-logo.gif' %}">
+    <link rel="stylesheet" href="{% static 'styles/style.css' %}">
+</head>
+<body>
+    <header>
+        {% include 'layout/header.html' %}
+    </header>
+    <main>
+        <aside class="presentation">
+            {% include 'home/presentation.html' %}
+        </aside>
+        <aside class="who-am-i">
+            {% include 'home/who-am-i.html' %}
+        </aside>
+    </main>
+</body>
+</html>
